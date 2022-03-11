@@ -19,6 +19,10 @@ Custom event handlers in `me.mcforgesample.eventhandler` then subscribe to custo
 
 Commands are found in `me.mcforgesample.command`. One of those would be the `TestCommand` which when triggered responds with a simple text in chat.
 
+#### Status
+
+`me.mcforgesample.status` contains classes that are initialized in the main class at `preInit()` and serve as some sort of organized memory storage of game states. It's main purpose is to save information that is available only during a special event, but is needed a few minutes later.
+
 #### Utils
 
 `me.mcforgesample.util` contains all sorts of Java files that provide some kind of - more or less universal - functionality. Some also provide functionality used in more than one event like the `HypixelEntityExtractor` that extracts and summarizes the stacked armor stands Hypixel - among other servers - likes so much.
