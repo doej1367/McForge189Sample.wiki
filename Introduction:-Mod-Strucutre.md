@@ -11,7 +11,7 @@ The main Java class is logically `me.mcforgesample.Main`. Here the initial funct
 
 #### Events and Event Handlers
 
-**The core event handler** is the `me.mcforgesample.HypixelEventHandler`. This one subscibes to standard Forge events like `ClientChatReceivedEvent`, `GuiScreenEvent.InitGuiEvent.Post`, `PlaySoundEvent`. If these events fulfill special criteria, they are used to trigger custom events listed in `me.mcforgesample.event` using `MinecraftForge.EVENT_BUS.post()`.
+**The core event handler** is the `me.mcforgesample.MinecraftEventHandler`. This one subscibes to standard Forge events like `ClientChatReceivedEvent`, `GuiScreenEvent.InitGuiEvent.Post`, `PlaySoundEvent`. If these events fulfill special criteria, they are used to trigger custom events listed in `me.mcforgesample.event` using `MinecraftForge.EVENT_BUS.post()`.
 
 Custom event handlers in `me.mcforgesample.eventhandler` then subscribe to custom events. This then is where the action happens.
 
