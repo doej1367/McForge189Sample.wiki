@@ -1,4 +1,4 @@
-# Contributing to HyblockRngAnalyzer
+# Setting up your own Forge Mod (or contributing to this one)
 
 ## Required Software
 - [Java Development Kit 8](https://www.oracle.com/java/technologies/downloads/#java8-windows) (latest version)
@@ -39,23 +39,24 @@
     - git command, Eclipse or some GUI (e.g. SourceTree)
 ### Part 7 - The coding
 19. Now you are all set. You can read a little bit about the structure of this Forge mod down below, start changing things, test your changes by building the mod and putting the jar in the mod folder (sadly the multiplayer testing environment is broken due to the new Mirosoft login changes), commit and push to your new branch and in the next step when you are all set, create a pull request.
-### Part 8 - Contribute to this project
+### Part 8 - Commit changes to your fork to this project
 20. Once you are you are happy with your result, you can commit and push everything to a new branch of your forked project
-21. If you want to create a pull request you can do that on the github page of your forked project
+### Part 9 - [Optional] Contribute changes to this project
+21. If your changes should go towards this example project and you want to create a pull request you can do that on the github page of your forked project
     - github automatically offers you that option once you've made changes to your forked project
 
 ## An introduction to the structure of this Forge mod
-The main Java class is logically `me.hyblockrnganalyzer.Main`. Here the initial functions executed on startup / initialisation of the mod are defined. The key part is what is in `public void init(FMLInitializationEvent event)`. Here commands - using `ClientCommandHandler.instance.registerCommand()` - and event handlers - using `MinecraftForge.EVENT_BUS.register()` - are registered.
+The main Java class is logically `me.mcforgesample.Main`. Here the initial functions executed on startup / initialisation of the mod are defined. The key part is what is in `public void init(FMLInitializationEvent event)`. Here commands - using `ClientCommandHandler.instance.registerCommand()` - and event handlers - using `MinecraftForge.EVENT_BUS.register()` - are registered.
 
-The core event handler is the `me.hyblockrnganalyzer.HypixelEventHandler`. This one subscibes to standard Forge events like `ClientChatReceivedEvent`, `GuiScreenEvent.InitGuiEvent.Post`, `PlaySoundEvent`. If these events fulfill special criteria, they are used to trigger custom events listed in `me.hyblockrnganalyzer.event` using `MinecraftForge.EVENT_BUS.post()`.
+The core event handler is the `me.mcforgesample.HypixelEventHandler`. This one subscibes to standard Forge events like `ClientChatReceivedEvent`, `GuiScreenEvent.InitGuiEvent.Post`, `PlaySoundEvent`. If these events fulfill special criteria, they are used to trigger custom events listed in `me.mcforgesample.event` using `MinecraftForge.EVENT_BUS.post()`.
 
-Custom event handlers in `me.hyblockrnganalyzer.eventhandler` then subscribe to these custom events like the `NucleusLootEvent` or the `OpenCustomChestEvent`.
+Custom event handlers in `me.mcforgesample.eventhandler` then subscribe to these custom events like the `NucleusLootEvent` or the `OpenCustomChestEvent`.
 
 Finally the data contained in these events gets extracted, parsed and put into one of the files.
 
-Commands are found in `me.hyblockrnganalyzer.command`. One of those would be the `CsvFileCreationCommand` which when triggered creates csv files fom the txt ones.
+Commands are found in `me.mcforgesample.command`. One of those would be the `CsvFileCreationCommand` which when triggered creates csv files fom the txt ones.
 
-`me.hyblockrnganalyzer.util` contains all sorts of Java files that provide some kind of - more or less universal - functionality. Some also provide functionality used in more than one event like the `HypixelEntityExtractor` that extracts and summarizes the stacked armor stands Hypixel - among other servers - likes so much. Others like the `DungeonChestStatus` are more specific to one event.
+`me.mcforgesample.util` contains all sorts of Java files that provide some kind of - more or less universal - functionality. Some also provide functionality used in more than one event like the `HypixelEntityExtractor` that extracts and summarizes the stacked armor stands Hypixel - among other servers - likes so much. Others like the `DungeonChestStatus` are more specific to one event.
 
 ## Sources
 - for the step by step setup guide
