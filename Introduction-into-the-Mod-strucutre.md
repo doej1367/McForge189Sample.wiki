@@ -1,4 +1,7 @@
 ## An introduction to the structure of this Forge mod
+### Config Files
+
+### Packages
 The main Java class is logically `me.mcforgesample.Main`. Here the initial functions executed on startup / initialisation of the mod are defined. The key part is what is in `public void init(FMLInitializationEvent event)`. Here commands - using `ClientCommandHandler.instance.registerCommand()` - and event handlers - using `MinecraftForge.EVENT_BUS.register()` - are registered.
 
 The core event handler is the `me.mcforgesample.HypixelEventHandler`. This one subscibes to standard Forge events like `ClientChatReceivedEvent`, `GuiScreenEvent.InitGuiEvent.Post`, `PlaySoundEvent`. If these events fulfill special criteria, they are used to trigger custom events listed in `me.mcforgesample.event` using `MinecraftForge.EVENT_BUS.post()`.
