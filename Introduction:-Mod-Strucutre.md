@@ -26,3 +26,7 @@ Commands are found in `me.mcforgesample.command`. One of those would be the `Tes
 #### Utils
 
 `me.mcforgesample.util` contains all sorts of Java files that provide some kind of - more or less universal - functionality. Some also provide functionality used in more than one event like the `HypixelEntityExtractor` that extracts and summarizes the stacked armor stands Hypixel - among other servers - likes so much.
+
+#### Wrapper
+
+`me.mcforgesample.wrapper` is for wrapper classes. These are classes that take a complex Minecraft Forge object and provide easy access to it's attributes.
