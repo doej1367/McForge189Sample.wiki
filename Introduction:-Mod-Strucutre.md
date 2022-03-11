@@ -1,6 +1,6 @@
 ## An introduction to the structure of this Forge mod
 ### Configuration Files
-`build.gradle` and `src/main/recources/recources/mcmod.info` are two files that need minor changes every now and then. Things like updating the mod version number for example.
+`build.gradle` and `src/main/recources/recources/mcmod.info` are two files that need minor changes every now and then. Things like updating the mod version number for example, which also needs an update in `me.mcforgesample.Main` every now and then.
 
 ### Packages and core Classes
 In `src/main/recources/java` all the packages and java classes can be found and this is the folder that you will spend most of your time modifying.
