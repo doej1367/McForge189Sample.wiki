@@ -40,7 +40,7 @@
     - git command, Eclipse or some GUI (e.g. SourceTree)
 ### Part 7 - The coding
 19. Now you are all set. Whats next? You can read a little bit about the structure of this Forge mod in the next wiki section, start changing things, test your changes by building the mod and putting the jar in the mod folder (sadly the multiplayer testing environment is broken due to the new Mirosoft login changes), commit and push to your new branch.
-    - **Testing**: As the testing environment is broken due to the new Mirosoft login changes, a `System.out.println()` here and there - which is normally not the way to do things - have become the next best thing you have to a debugger. To see those outputs during runtime once the mod has been build and installed, you have to switch on the `output log` in the minecraft launcher settings before you start Minecraft Forge 1.8.9.
+    - **Testing**: As the testing environment is broken due to the new Mirosoft login changes, a `System.out.println()` here and there - which is normally not the way to do things - has become the next best thing you have to a debugger. To see those outputs during runtime once the mod has been build and installed, you have to switch on the `output log` in the minecraft launcher settings before you start Minecraft Forge 1.8.9.
 ### Part 8 - Commit changes to your fork to this project
 20. Once you are you are happy with your result, you can commit and push everything to a new branch of your forked project
 ### Part 9 - [Optional] Contribute changes to this project
