@@ -23,7 +23,7 @@
 ### Part 4 - Forge MDK: How to setup the eclipse workspace
 8. Download and Extract the `Forge 1.8.9 MDK`
 9. Copy the `eclipse` folder to the folder you cloned this project into
-9.1. Sidenote: If you want to start a fresh project you can replace step 6 by starting your own repository, clone that one in step 7 and copy not  everything instead of just the eclipse folder in this step 9.
+    - Sidenote: If you want to start a fresh project you can replace step 6 by starting your own repository, clone that one in step 7 and copy not  everything instead of just the eclipse folder in this step 9.
 10. Open the command line (cmd) 
 11. Navigate to that folder you cloned this project into using `cd <your folder path>`
     - Tip: you can change drives using e.g. `C:`, `D:`, `E:`, etc.
