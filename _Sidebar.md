@@ -1,4 +1,4 @@
 - [Home](https://github.com/doej1367/McForge189Sample/wiki)
 - [Dev Environment Setup](https://github.com/doej1367/McForge189Sample/wiki/Dev-Environment-Setup)
-- [Forge Client Sided Events](https://github.com/doej1367/McForge189Sample/wiki/Forge-Client-Sided-Events)
 - [Introduction: Mod Strucutre](https://github.com/doej1367/McForge189Sample/wiki/Introduction:-Mod-Strucutre)
+- [Forge Client Sided Events](https://github.com/doej1367/McForge189Sample/wiki/Forge-Client-Sided-Events)
