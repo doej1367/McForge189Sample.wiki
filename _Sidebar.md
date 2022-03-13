@@ -1,4 +1,4 @@
-- [Home](#)
-- [Dev Environment Setup](#Dev-Environment-Setup)
-- [Forge Client Sided Events](#Forge-Client-Sided-Events)
-- [Introduction: Mod Strucutre](#Introduction:-Mod-Strucutre)
+- [Home](/wiki)
+- [Dev Environment Setup](/wiki/Dev-Environment-Setup)
+- [Forge Client Sided Events](/wiki/Forge-Client-Sided-Events)
+- [Introduction: Mod Strucutre](/wiki/Introduction:-Mod-Strucutre)
