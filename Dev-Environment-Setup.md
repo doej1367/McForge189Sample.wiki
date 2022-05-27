@@ -31,20 +31,22 @@
 13. Start `Eclipse`
 14. Select `<your folder path>\Modding Workspace\eclipse` as eclipse workspace
 15. Switch to Dark Mode if you like: `Window > Preferences > General > Appearance > Theme: Dark`
-### Part 5 - Build the mod to a .jar file
-16. Rightclick your Forge project in eclipse and go to `Show in > Terminal`
-17. Build the projects jar file with `gradlew build`
+### Part 5 - Set build environment to java 1.8
+16. add `sourceCompatibility = 1.8` and `targetCompatibility = 1.8` to the `build.gradle` file
+### Part 6 - Build the mod to a .jar file
+17. Rightclick your Forge project in eclipse and go to `Show in > Terminal`
+18. Build the projects jar file with `gradlew build`
     - the jar file can be found under `build \ libs`
-### Part 6 - Git branch
-18. Create a new branch and switch to it
+### Part 7 - Git branch
+19. Create a new branch and switch to it
     - git command, Eclipse or some GUI (e.g. SourceTree)
-### Part 7 - The coding
-19. Now you are all set. Whats next? You can read a little bit about the structure of this Forge mod in the next wiki section, start changing things, test your changes by building the mod and putting the jar in the mod folder (sadly the multiplayer testing environment is broken due to the new Mirosoft login changes), commit and push to your new branch.
+### Part 8 - The coding
+20. Now you are all set. Whats next? You can read a little bit about the structure of this Forge mod in the next wiki section, start changing things, test your changes by building the mod and putting the jar in the mod folder (sadly the multiplayer testing environment is broken due to the new Mirosoft login changes), commit and push to your new branch.
     - **Testing**: As the testing environment is broken due to the new Mirosoft login changes, a `System.out.println()` here and there - which is normally not the way to do things - has become the next best thing you have to a debugger. To see those outputs during runtime once the mod has been build and installed, you have to switch on the `output log` in the minecraft launcher settings before you start Minecraft Forge 1.8.9.
-### Part 8 - Commit changes to your fork to this project
-20. Once you are you are happy with your result, you can commit and push everything to a new branch of your forked project
-### Part 9 - [Optional] Contribute changes to this project
-21. If your changes should go towards this example project and you want to create a pull request you can do that on the github page of your forked project
+### Part 9 - Commit changes to your fork to this project
+21. Once you are you are happy with your result, you can commit and push everything to a new branch of your forked project
+### Part 10 - [Optional] Contribute changes to this project
+22. If your changes should go towards this example project and you want to create a pull request you can do that on the github page of your forked project
     - github automatically offers you that option once you've made changes to your forked project
 
 ## Sources
